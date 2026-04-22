@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CowPl\\source\\repos\\lab11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\app.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\app.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\models\\subscribition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\models\\subscribition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\migrations\\20260422161117_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\migrations\\20260422161117_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|c:\\users\\cowpl\\source\\repos\\lab11\\lab11\\lab11.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E1E2B2E-4134-496B-A61D-9B9B1713187D}|lab11\\lab11.csproj|solutionrelative:lab11\\lab11.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\App.xaml.cs",
+              "RelativeDocumentMoniker": "lab11\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\App.xaml.cs*",
+              "RelativeToolTip": "lab11\\App.xaml.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:43:19.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\App.xaml",
+              "RelativeDocumentMoniker": "lab11\\App.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\App.xaml",
+              "RelativeToolTip": "lab11\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-22T18:43:16.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "lab11\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "lab11\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T18:42:55.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "lab11\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\LoginWindow.xaml",
+              "RelativeToolTip": "lab11\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-22T18:42:28.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260422161117_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Migrations\\20260422161117_InitialCreate.cs",
+              "RelativeDocumentMoniker": "lab11\\Migrations\\20260422161117_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Migrations\\20260422161117_InitialCreate.cs",
+              "RelativeToolTip": "lab11\\Migrations\\20260422161117_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T16:11:17.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "lab11\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "lab11\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:59:44.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "lab11\\Models\\Training.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Models\\Training.cs*",
+              "RelativeToolTip": "lab11\\Models\\Training.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:54:02.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Subscribition.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Models\\Subscribition.cs",
+              "RelativeDocumentMoniker": "lab11\\Models\\Subscribition.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Models\\Subscribition.cs",
+              "RelativeToolTip": "lab11\\Models\\Subscribition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:53:35.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "lab11\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\Models\\Client.cs",
+              "RelativeToolTip": "lab11\\Models\\Client.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wA4AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:52:55.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "lab11.csproj",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\lab11.csproj",
+              "RelativeDocumentMoniker": "lab11\\lab11.csproj",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\lab11.csproj",
+              "RelativeToolTip": "lab11\\lab11.csproj",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T17:46:12.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "lab11\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\MainWindow.xaml*",
+              "RelativeToolTip": "lab11\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T17:43:50.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "lab11\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\CowPl\\source\\repos\\lab11\\lab11\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "lab11\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAwwOEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:43:48.911Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
